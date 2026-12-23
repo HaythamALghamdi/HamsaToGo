@@ -1,7 +1,7 @@
 name: hamsa_flutter
 description: Hamsa To Go — Coffee Ordering App
 publish_to: 'none'
-version: 1.1.7+27
+version: 1.1.8+28
 
 environment:
   sdk: '>=3.3.0 <4.0.0'
@@ -71,12 +71,13 @@ dev_dependencies:
 
 # ─── App Icon generation (run: dart run flutter_launcher_icons) ───
 flutter_launcher_icons:
-  image_path: "assets/icon/icon.png"            # 1024×1024 master (2.jpg)
+  image_path: "assets/icon/icon.png"            # 1024×1024 iOS master
+  image_path_android: "assets/icon/icon_foreground.png"  # 1024×1024 Android master
   android: true
   ios: true
   remove_alpha_ios: true                        # App Store rejects icons with alpha
-  adaptive_icon_background: "#FFFFFF"           # matches the icon's white background
-  adaptive_icon_foreground: "assets/icon/icon_foreground.png"  # padded logo, white margins
+  adaptive_icon_background: "#124735"           # matches the icon's green background
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"  # white mark, green margins
 
 flutter:
   uses-material-design: true
